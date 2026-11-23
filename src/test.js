@@ -1,3 +1,5 @@
-const a=5;
+function hello(){
+    console.log("Hello world")
+}
 
-console.log(a);
+hello();
